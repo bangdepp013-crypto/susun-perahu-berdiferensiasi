@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Susun Langkah: Perahu Origami</title>
+<meta name="claude:search" content="Permainan susun langkah untuk anak kelas 4 SD. Pemain mengurutkan kartu langkah membuat perahu origami, dengan tiga jalur (4, 6, dan 8 langkah), tombol baca suara, dan bantuan bertahap. Mirip permainan mengurutkan kartu atau puzzle urutan. Warna biru laut yang cerah dan huruf besar.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<div class="top">
+  <div><h1>Susun Langkah: Perahu Origami</h1>
+  <p class="sub">Ketuk kartu langkah, lalu urutkan dari yang paling awal sampai akhir.</p></div>
+  <button class="util" id="big" aria-pressed="false">Huruf besar</button>
+</div>
+<div class="tabs" id="tabs" role="group" aria-label="Pilih jalur"></div>
+<div class="grid">
+  <section aria-labelledby="h-urut"><h2 id="h-urut">Urutan langkahku</h2><ol id="slots"></ol></section>
+  <section aria-labelledby="h-kartu"><h2 id="h-kartu">Kartu langkah</h2><ul id="pool" class="pool"></ul></section>
+</div>
+<div class="row">
+  <button class="go" id="check">Periksa urutan</button>
+  <button class="alt" id="help">Minta bantuan (<span id="hn">0</span>/3)</button>
+  <button class="alt" id="again">Acak ulang</button>
+</div>
+<p class="msg" id="msg" role="status" aria-live="polite">Pilih jalur, lalu mulai menyusun.</p>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
